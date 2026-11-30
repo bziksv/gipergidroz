@@ -85,7 +85,7 @@
           resolve({
             data: {
               body:
-                '<iframe width="100%" height="360" src="https://drive.google.com/file/d/1vV2P4lNMVPm4UzseWy6tBbWzUIQQJUD4/preview"></iframe>',
+                '<video width="100%" height="360" controls playsinline preload="metadata"><source src="/video/swisto3-instruction.mp4" type="video/mp4"></video>',
             },
           });
           return;
