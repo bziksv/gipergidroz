@@ -22,7 +22,8 @@ ssh "$HOST" "rm -rf \
   $WEBROOT/docs/gipergidroz-data-consent \
   $WEBROOT/docs/gipergidroz-recommendations \
   $WEBROOT/css/legal.css 2>/dev/null; \
-  cd $WEBROOT && tar xzf /tmp/gipergidroz-dist.tar.gz && rm -f /tmp/gipergidroz-dist.tar.gz"
+  cd $WEBROOT && tar xzf /tmp/gipergidroz-dist.tar.gz && rm -f /tmp/gipergidroz-dist.tar.gz; \
+  chmod -R a+rX $WEBROOT/video 2>/dev/null || true"
 
 echo "==> Update git mirror on server"
 ssh "$HOST" "bash -lc '
