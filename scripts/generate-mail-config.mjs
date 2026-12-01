@@ -6,7 +6,7 @@ const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const legal = JSON.parse(fs.readFileSync(path.join(root, 'src/data/legal.json'), 'utf8'));
 const out = path.join(root, 'public/api/_mail_config.php');
 
-const to = legal.email || 'sale@gipergidroz.su';
+const to = legal.mail_to || legal.email || 'sale@gipergidroz.su';
 const site = legal.site_host || 'gipergidroz.su';
 
 const php = `<?php

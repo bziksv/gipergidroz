@@ -1,20 +1,22 @@
 {
-  "operator_name": "ООО «АЛЬМАМЕД»",
+  "operator_name": "ООО «ВИЛМЕД»",
   "operator_short": "Оператор",
   "operator_legal_form": "Оператор",
-  "inn": "3663147243",
-  "ogrn": "1153661007406",
+  "inn": "3662302802",
+  "ogrn": "1223600020599",
   "site": "https://gipergidroz.su/",
   "site_host": "gipergidroz.su",
-  "email": "sale@gipergidroz.su",
-  "phone": "+7 (499) 322-98-09",
-  "phone_href": "+74993229809",
-  "address_legal": "394026, Воронеж, Московский пр-кт, 19, помещ. 1/46",
-  "address_store": "394026, Воронеж, Московский пр-кт, 19, помещ. 1/46",
+  "email": "info@vilmed.ru",
+  "phone": "+7 (499) 113-02-70",
+  "phone_href": "+74991130270",
+  "address_legal": "394026, Россия, Воронежская обл., г. Воронеж, пр-кт Московский, д. 19, помещ. 1/19",
+  "address_store": "394026, Россия, Воронежская обл., г. Воронеж, пр-кт Московский, д. 19, помещ. 1/19",
   "urls": {
     "cookie": "/docs/previews/gipergidroz-cookies.png",
     "personal_data": "/docs/previews/gipergidroz-personal-data.png",
     "consent": "/docs/previews/gipergidroz-data-consent.png",
     "recommendation": "/docs/previews/gipergidroz-recommendations.png"
-  }
+  },
+  "kpp": "366201001",
+  "mail_to": "sale@gipergidroz.su"
 }
